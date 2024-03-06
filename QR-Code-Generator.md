@@ -1,0 +1,1 @@
+This website is actually a QR code generator. By using this we can generate a QR code of any link or text. That's all guys. If you need to generate a code, you guys can put your link in the link box and then press the button "Generate QR Code". Then it will provide you a QR code of your link that you provided. 
